@@ -1,5 +1,1259 @@
 [
  {
+  "name": "Genestra Pancreatin, 60 Capsules",
+  "slug": "genestra-pancreatin",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-pancreatin/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-pancreatin-1.jpg",
+   "genestra-pancreatin-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Multi Cal Mag Liquid, 450 mL",
+  "slug": "genestra-multi-cal-mag-liquid",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-multi-cal-mag-liquid/",
+  "categories": [
+   "Calcium",
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-multi-cal-mag-liquid-1.jpg",
+   "genestra-multi-cal-mag-liquid-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Iron Plus Gummies, 60 Gummies",
+  "slug": "genestra-iron-plus-gummies",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-iron-plus-gummies/",
+  "categories": [
+   "Iron"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-iron-plus-gummies-1.jpg",
+   "genestra-iron-plus-gummies-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra HMF Immune Shelf-Stable, 25 Chewable Tablets",
+  "slug": "genestra-hmf-immune-shelf-stable",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-hmf-immune-shelf-stable/",
+  "categories": [
+   "Immune Support",
+   "Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-hmf-immune-shelf-stable-1.jpg",
+   "genestra-hmf-immune-shelf-stable-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra English Ivy Cough &#38; Cold, 120 mL",
+  "slug": "genestra-english-ivy-cough-cold",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-english-ivy-cough-cold/",
+  "categories": [
+   "Cough and Cold",
+   "Mucus and Phlegm"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-english-ivy-cough-cold-1.jpg",
+   "genestra-english-ivy-cough-cold-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Mobility Joint + NEM, 90 Capsules",
+  "slug": "genestra-mobility-joint-nem",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-mobility-joint-nem/",
+  "categories": [
+   "Gut &amp; Joint Support"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-mobility-joint-nem-1.jpg",
+   "genestra-mobility-joint-nem-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Super EFA Forte Capsules + D, 60 Softgels",
+  "slug": "genestra-super-efa-forte-2",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-super-efa-forte-2/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-super-efa-forte-2-1.jpg",
+   "genestra-super-efa-forte-2-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Super EFA Forte Liquid + D, 200 mL",
+  "slug": "genestra-super-efa-forte-liquid-3",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-super-efa-forte-liquid-3/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-super-efa-forte-liquid-3-1.jpg",
+   "genestra-super-efa-forte-liquid-3-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Vitex agnus-castus, 60 Capsules",
+  "slug": "genestra-vitex-agnus-castus",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-vitex-agnus-castus/",
+  "categories": [
+   "Female Reproductive Health"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-vitex-agnus-castus-1.jpg",
+   "genestra-vitex-agnus-castus-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Curcumin Complex, 60 Capsules",
+  "slug": "genestra-curcumin-complex",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-curcumin-complex/",
+  "categories": [
+   "Gut &amp; Joint Support"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-curcumin-complex-1.jpg",
+   "genestra-curcumin-complex-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Saw Palmetto Plus, 60 Capsules",
+  "slug": "genestra-saw-palmetto-plus",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-saw-palmetto-plus/",
+  "categories": [
+   "Prostate Support"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-saw-palmetto-plus-1.jpg",
+   "genestra-saw-palmetto-plus-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Amino L-Tyrosine, 60 Capsules",
+  "slug": "genestra-amino-l-tyrosine",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-amino-l-tyrosine/",
+  "categories": [
+   "Stress Support"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-amino-l-tyrosine-1.jpg",
+   "genestra-amino-l-tyrosine-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Ichol Plus Digestive Formula, 90 Capsules",
+  "slug": "genestra-ichol-plus-digestive",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-ichol-plus-digestive/",
+  "categories": [
+   "Liver Support"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-ichol-plus-digestive-1.jpg",
+   "genestra-ichol-plus-digestive-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Phyto-Gen CM-gen, 15 mL",
+  "slug": "genestra-phyto-gen-cm-gen",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-phyto-gen-cm-gen/",
+  "categories": [
+   "Natural/Herbal Product"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-phyto-gen-cm-gen-1.jpg",
+   "genestra-phyto-gen-cm-gen-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Adreno Calm, 120 Capsules",
+  "slug": "genestra-adreno-calm",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-adreno-calm/",
+  "categories": [
+   "Stress Support"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-adreno-calm-1.jpg",
+   "genestra-adreno-calm-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Black Walnut Combination #1, 60 mL",
+  "slug": "genestra-black-walnut",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-black-walnut/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-black-walnut-1.jpg",
+   "genestra-black-walnut-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra D3 1000, 120 Chewable Tablets",
+  "slug": "genestra-d3-1000",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-d3-1000/",
+  "categories": [
+   "Vitamin D"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-d3-1000-1.jpg",
+   "genestra-d3-1000-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Super EFA Liquid Orange, 500 mL",
+  "slug": "genestra-super-efa-liquid-orange-2",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-super-efa-liquid-orange-2/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-super-efa-liquid-orange-2-1.jpg",
+   "genestra-super-efa-liquid-orange-2-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Super EFA Liquid Orange, 200 mL",
+  "slug": "genestra-super-efa-liquid-orange",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-super-efa-liquid-orange/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-super-efa-liquid-orange-1.jpg",
+   "genestra-super-efa-liquid-orange-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Super EFA, 120 Softgels",
+  "slug": "genestra-super-efa-120-softgels",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-super-efa-120-softgels/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-super-efa-120-softgels-1.jpg",
+   "genestra-super-efa-120-softgels-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Phos Choline Phospholipid Formula, 90 Softgels",
+  "slug": "phos-choline-phospholipid",
+  "permalink": "https://quiickmedicine.ca/product/details/phos-choline-phospholipid/",
+  "categories": [
+   "Liver Support"
+  ],
+  "tags": [],
+  "files": [
+   "phos-choline-phospholipid-1.jpg",
+   "phos-choline-phospholipid-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Magnesium, 90 Capsules",
+  "slug": "genestra-magnesium",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-magnesium/",
+  "categories": [
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-magnesium-1.jpg",
+   "genestra-magnesium-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Liquid Iron, 240 mL",
+  "slug": "genestra-liquid-iron-240-ml",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-liquid-iron-240-ml/",
+  "categories": [
+   "Iron"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-liquid-iron-240-ml-1.jpg",
+   "genestra-liquid-iron-240-ml-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra GTF Chromium, 120 Tablets",
+  "slug": "genestra-gtf-chromium",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-gtf-chromium/",
+  "categories": [
+   "Minerals"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-gtf-chromium-1.jpg",
+   "genestra-gtf-chromium-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra D-Mulsion 1000 Spearmint, 30 mL",
+  "slug": "genestra-d-mulsion-1000",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-d-mulsion-1000/",
+  "categories": [
+   "Vitamin D"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-d-mulsion-1000-1.jpg",
+   "genestra-d-mulsion-1000-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra D3 1000 Drops, 30 mL",
+  "slug": "genestra-d3-1000-drops-30-ml",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-d3-1000-drops-30-ml/",
+  "categories": [
+   "Vitamin D"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-d3-1000-drops-30-ml-1.jpg",
+   "genestra-d3-1000-drops-30-ml-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra D3 1000, 90 Capsules",
+  "slug": "genestra-d3-1000-90-capsules",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-d3-1000-90-capsules/",
+  "categories": [
+   "Vitamin D"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-d3-1000-90-capsules-1.jpg",
+   "genestra-d3-1000-90-capsules-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Col-Sterol Plant Sterol Formula, 60 Softgels",
+  "slug": "genestra-col-sterol-plant-sterol",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-col-sterol-plant-sterol/",
+  "categories": [
+   "Cardiovascular Support"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-col-sterol-plant-sterol-1.jpg",
+   "genestra-col-sterol-plant-sterol-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Cal Mag Liquid + Vanilla, 450 mL",
+  "slug": "genestra-cal-mag-liquid-vanilla",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-cal-mag-liquid-vanilla/",
+  "categories": [
+   "Calcium",
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-cal-mag-liquid-vanilla-1.jpg",
+   "genestra-cal-mag-liquid-vanilla-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Bio B12 + Folic Acid, 60 Chewable Tablets",
+  "slug": "genestra-bio-b12-folic-acid",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-bio-b12-folic-acid/",
+  "categories": [
+   "Vitamin B"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-bio-b12-folic-acid-1.jpg",
+   "genestra-bio-b12-folic-acid-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Phyto Greens, 180 Capsules",
+  "slug": "genestra-phyto-greens",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-phyto-greens/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-phyto-greens-1.jpg",
+   "genestra-phyto-greens-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Super DHA Forte Liquid, 150 mL",
+  "slug": "genestra-super-dha-forte-liquid",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-super-dha-forte-liquid/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-super-dha-forte-liquid-1.jpg",
+   "genestra-super-dha-forte-liquid-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Super EFA Forte Liquid, 500 mL",
+  "slug": "genestra-super-efa-forte-liquid-2",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-super-efa-forte-liquid-2/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-super-efa-forte-liquid-2-1.jpg",
+   "genestra-super-efa-forte-liquid-2-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Children&#8217;s Chewable Vitamins, 100 Tablets",
+  "slug": "childrens-chewable-vitamins",
+  "permalink": "https://quiickmedicine.ca/product/details/childrens-chewable-vitamins/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "childrens-chewable-vitamins-1.jpg",
+   "childrens-chewable-vitamins-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Cal Mag Berry Liquid, 450 mL",
+  "slug": "genestra-cal-mag-berry-liquid",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-cal-mag-berry-liquid/",
+  "categories": [
+   "Calcium",
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-cal-mag-berry-liquid-1.jpg",
+   "genestra-cal-mag-berry-liquid-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Biotone EFA, 100 Softgels",
+  "slug": "genestra-biotone-efa",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-biotone-efa/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-biotone-efa-1.jpg",
+   "genestra-biotone-efa-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra GLA 130 Primrose Oil, 90 Softgels",
+  "slug": "genestra-gla-130-primrose-oil",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-gla-130-primrose-oil/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-gla-130-primrose-oil-1.jpg",
+   "genestra-gla-130-primrose-oil-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Multi EFA, 90 Softgels",
+  "slug": "genestra-multi-efa",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-multi-efa/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-multi-efa-1.jpg",
+   "genestra-multi-efa-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Super EFA Forte Liquid, 200 mL",
+  "slug": "genestra-super-efa-forte-liquid",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-super-efa-forte-liquid/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-super-efa-forte-liquid-1.jpg",
+   "genestra-super-efa-forte-liquid-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Super EFA Forte, 60 Softgels",
+  "slug": "genestra-super-efa-forte",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-super-efa-forte/",
+  "categories": [],
+  "tags": [],
+  "files": [
+   "genestra-super-efa-forte-1.jpg",
+   "genestra-super-efa-forte-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Digest Plus, 90 Tablets",
+  "slug": "genestra-digest-plus",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-digest-plus/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-digest-plus-1.jpg",
+   "genestra-digest-plus-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Bio Enzymes, 100 Tablets",
+  "slug": "genestra-bio-enzymes",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-bio-enzymes/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-bio-enzymes-1.jpg",
+   "genestra-bio-enzymes-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Magnesium Gummies, 60 Gummies",
+  "slug": "genestra-magnesium-gummies",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-magnesium-gummies/",
+  "categories": [
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-magnesium-gummies-1.jpg",
+   "genestra-magnesium-gummies-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Liquid Iodine, 30 mL",
+  "slug": "genestra-liquid-iodine-30-ml",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-liquid-iodine-30-ml/",
+  "categories": [
+   "Minerals"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-liquid-iodine-30-ml-1.jpg",
+   "genestra-liquid-iodine-30-ml-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Vitamin C Gummies, 100 Gummies",
+  "slug": "genestra-vitamin-c-gummies",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-vitamin-c-gummies/",
+  "categories": [
+   "Vitamin C"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-vitamin-c-gummies-1.jpg",
+   "genestra-vitamin-c-gummies-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra D-Mulsion Berry, 30 mL",
+  "slug": "genestra-d-mulsion-berry-30-ml",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-d-mulsion-berry-30-ml/",
+  "categories": [
+   "Vitamin D"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-d-mulsion-berry-30-ml-1.jpg",
+   "genestra-d-mulsion-berry-30-ml-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Collagen Liquid Enhanced, 450 mL",
+  "slug": "genestra-collagen-liquid",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-collagen-liquid/",
+  "categories": [
+   "Collagen"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-collagen-liquid-1.jpg",
+   "genestra-collagen-liquid-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Colloidal Multi Minerals Liquid, 1000 mL",
+  "slug": "genestra-colloidal-multi",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-colloidal-multi/",
+  "categories": [
+   "Minerals",
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-colloidal-multi-1.jpg",
+   "genestra-colloidal-multi-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Zinc Picolinate Formula, 60 Capsules",
+  "slug": "genestra-zinc-picolinate-formula",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-zinc-picolinate-formula/",
+  "categories": [
+   "Minerals"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-zinc-picolinate-formula-1.jpg",
+   "genestra-zinc-picolinate-formula-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Pregna Vite, 180 Capsules",
+  "slug": "genestra-pregna-vite",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-pregna-vite/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-pregna-vite-1.jpg",
+   "genestra-pregna-vite-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Magnesium Glycinate Liquid, 450 mL",
+  "slug": "genestra-magnesium-glycinate",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-magnesium-glycinate/",
+  "categories": [
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-magnesium-glycinate-1.jpg",
+   "genestra-magnesium-glycinate-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Magnesium Complex Liquid, 450 mL",
+  "slug": "genestra-magnesium-complex",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-magnesium-complex/",
+  "categories": [
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-magnesium-complex-1.jpg",
+   "genestra-magnesium-complex-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Scorbatate, 170 g",
+  "slug": "genestra-scorbatate-170-g",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-scorbatate-170-g/",
+  "categories": [
+   "Vitamin C"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-scorbatate-170-g-1.jpg",
+   "genestra-scorbatate-170-g-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Cal Mag Raspberry Liquid, 450 mL",
+  "slug": "genestra-cal-mag-raspberry",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-cal-mag-raspberry/",
+  "categories": [
+   "Calcium",
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-cal-mag-raspberry-1.jpg",
+   "genestra-cal-mag-raspberry-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Liquid B Complex, 450 mL",
+  "slug": "genestra-liquid-b-complex",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-liquid-b-complex/",
+  "categories": [
+   "Vitamin B"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-liquid-b-complex-1.jpg",
+   "genestra-liquid-b-complex-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Maxum Multi Vite, 180 Vegetable Capsules",
+  "slug": "genestra-maxum-multi-vite",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-maxum-multi-vite/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-maxum-multi-vite-1.jpg",
+   "genestra-maxum-multi-vite-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra C1000, 120 Tablets",
+  "slug": "genestra-c1000-120-tablets",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-c1000-120-tablets/",
+  "categories": [
+   "Vitamin C"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-c1000-120-tablets-1.jpg",
+   "genestra-c1000-120-tablets-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra D3 K2 Mulsion, 30 mL",
+  "slug": "genestra-d3-k2-mulsion-30-ml",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-d3-k2-mulsion-30-ml/",
+  "categories": [
+   "Vitamin D"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-d3-k2-mulsion-30-ml-1.jpg",
+   "genestra-d3-k2-mulsion-30-ml-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Zinc Gummies, 100 Gummies",
+  "slug": "genestra-zinc-gummies",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-zinc-gummies/",
+  "categories": [
+   "Minerals"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-zinc-gummies-1.jpg",
+   "genestra-zinc-gummies-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Zinc Glycinate Liquid, 450 mL",
+  "slug": "genestra-zinc-glycinate-liquid",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-zinc-glycinate-liquid/",
+  "categories": [
+   "Minerals"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-zinc-glycinate-liquid-1.jpg",
+   "genestra-zinc-glycinate-liquid-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra Active B Complex, 60 Capsules",
+  "slug": "genestra-active-b-complex",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-active-b-complex/",
+  "categories": [
+   "Vitamin B"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-active-b-complex-1.jpg",
+   "genestra-active-b-complex-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra MenoRelief, 60 Capsules",
+  "slug": "genestra-menorelief-60-capsules",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-menorelief-60-capsules/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-menorelief-60-capsules-1.jpg",
+   "genestra-menorelief-60-capsules-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra HMF Fit for School Shelf-Stable, 25 Chewable Tablets",
+  "slug": "genestra-hmf-fit-for-school",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-hmf-fit-for-school/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics",
+   "Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-hmf-fit-for-school-1.jpg",
+   "genestra-hmf-fit-for-school-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra HMF Women&#8217;s Daily Shelf-Stable, 25 Vegetable Capsules",
+  "slug": "genestra-hmf-womens-daily",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-hmf-womens-daily/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics",
+   "Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-hmf-womens-daily-1.jpg",
+   "genestra-hmf-womens-daily-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra HMF Multi Strain Shelf-Stable, 50 Capsules",
+  "slug": "genestra-hmf-multi-strain",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-hmf-multi-strain/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics",
+   "Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-hmf-multi-strain-1.jpg",
+   "genestra-hmf-multi-strain-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra HMF IBS Relief Shelf-Stable, 25 Capsules",
+  "slug": "genestra-hmf-ibs-relief",
+  "permalink": "https://quiickmedicine.ca/product/details/genestra-hmf-ibs-relief/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics",
+   "Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "genestra-hmf-ibs-relief-1.jpg",
+   "genestra-hmf-ibs-relief-2.jpg"
+  ]
+ },
+ {
+  "name": "Genestra HMF Intensive Shelf-Stable, 25 Vegetable Capsules",
+  "slug": "hmf-intensive-shelf-stable",
+  "permalink": "https://quiickmedicine.ca/product/details/hmf-intensive-shelf-stable/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics",
+   "Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "hmf-intensive-shelf-stable-1.jpg",
+   "hmf-intensive-shelf-stable-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Black Maca, 90 Vegetable Capsules",
+  "slug": "canprev-black-maca",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-black-maca/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-black-maca-1.jpg",
+   "canprev-black-maca-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Andrographis, 60 Vegetable Capsules",
+  "slug": "canprev-andrographis",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-andrographis/",
+  "categories": [
+   "Immune Support"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-andrographis-1.jpg",
+   "canprev-andrographis-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Phosphatidylserine 100, 60 Vegetable Capsules",
+  "slug": "canprev-phosphatidylserine-100",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-phosphatidylserine-100/",
+  "categories": [
+   "Cognitive &amp; Neural"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-phosphatidylserine-100-1.jpg",
+   "canprev-phosphatidylserine-100-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Acetyl L-Carnitine 600, 120 Vegetable Capsules",
+  "slug": "canprev-acetyl-l-carnitine-600",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-acetyl-l-carnitine-600/",
+  "categories": [
+   "Cognitive &amp; Neural"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-acetyl-l-carnitine-600-1.jpg",
+   "canprev-acetyl-l-carnitine-600-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Saccharomyces Boulardii, 60 Vegetable Capsules",
+  "slug": "canprev-saccharomyces-boulardii",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-saccharomyces-boulardii/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics",
+   "Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-saccharomyces-boulardii-1.jpg",
+   "canprev-saccharomyces-boulardii-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Creatine MagnaPower Unflavoured, 188 g",
+  "slug": "canprev-creatine-magnapower",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-creatine-magnapower/",
+  "categories": [
+   "Sport Nutrition"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-creatine-magnapower-1.jpg",
+   "canprev-creatine-magnapower-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Creatine MagnaPower Peachy Mango, 225 g",
+  "slug": "creatine-magnapower-peachy",
+  "permalink": "https://quiickmedicine.ca/product/details/creatine-magnapower-peachy/",
+  "categories": [
+   "Sport Nutrition"
+  ],
+  "tags": [],
+  "files": [
+   "creatine-magnapower-peachy-1.jpg",
+   "creatine-magnapower-peachy-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Healthy Liver, 120 Vegetable Capsules",
+  "slug": "canprev-healthy-liver",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-healthy-liver/",
+  "categories": [
+   "Liver Support"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-healthy-liver-1.jpg",
+   "canprev-healthy-liver-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev K2, 240 Softgels",
+  "slug": "canprev-k2-240-softgels",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-k2-240-softgels/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-k2-240-softgels-1.jpg",
+   "canprev-k2-240-softgels-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Pro Essentials ACES + Zinc &#38; Copper, 90 Vegetable Capsules",
+  "slug": "pro-essentials-aces-zinc-copper",
+  "permalink": "https://quiickmedicine.ca/product/details/pro-essentials-aces-zinc-copper/",
+  "categories": [
+   "Minerals"
+  ],
+  "tags": [],
+  "files": [
+   "pro-essentials-aces-zinc-copper-1.jpg",
+   "pro-essentials-aces-zinc-copper-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Turkey Tail Full Spectrum, 60 Vegetable Capsules",
+  "slug": "turkey-tail-full-spectrum",
+  "permalink": "https://quiickmedicine.ca/product/details/turkey-tail-full-spectrum/",
+  "categories": [
+   "Immune Support"
+  ],
+  "tags": [],
+  "files": [
+   "turkey-tail-full-spectrum-1.jpg",
+   "turkey-tail-full-spectrum-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Reishi Full Spectrum, 60 Vegetable Capsules",
+  "slug": "canprev-reishi-full-spectrum",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-reishi-full-spectrum/",
+  "categories": [
+   "Immune Support"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-reishi-full-spectrum-1.jpg",
+   "canprev-reishi-full-spectrum-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Chaga Full Spectrum, 60 Vegetable Capsules",
+  "slug": "canprev-chaga-full-spectrum",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-chaga-full-spectrum/",
+  "categories": [
+   "Immune Support"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-chaga-full-spectrum-1.jpg",
+   "canprev-chaga-full-spectrum-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Cordyceps Full Spectrum, 60 Vegetable Capsules",
+  "slug": "canprev-cordyceps-full-spectrum",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-cordyceps-full-spectrum/",
+  "categories": [
+   "Immune Support"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-cordyceps-full-spectrum-1.jpg",
+   "canprev-cordyceps-full-spectrum-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Lion&#8217;s Mane Full Spectrum, 60 Vegetable Capsules",
+  "slug": "canprev-lions-mane-full-spectrum",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-lions-mane-full-spectrum/",
+  "categories": [
+   "Cognitive &amp; Neural"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-lions-mane-full-spectrum-1.jpg",
+   "canprev-lions-mane-full-spectrum-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Multi-Mushroom Full Spectrum, 60 Vegetable Capsules",
+  "slug": "multi-mushroom-full-spectrum",
+  "permalink": "https://quiickmedicine.ca/product/details/multi-mushroom-full-spectrum/",
+  "categories": [
+   "Immune Support",
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "multi-mushroom-full-spectrum-1.jpg",
+   "multi-mushroom-full-spectrum-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Green Tea, 120 Vegetable Capsules",
+  "slug": "canprev-green-tea",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-green-tea/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-green-tea-1.jpg",
+   "canprev-green-tea-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev TUDCA, 60 Vegetable Capsules",
+  "slug": "canprev-tudca",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-tudca/",
+  "categories": [
+   "Liver Support"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-tudca-1.jpg",
+   "canprev-tudca-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Choline, 90 Vegetable Capsules",
+  "slug": "canprev-choline",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-choline/",
+  "categories": [
+   "Cognitive &amp; Neural"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-choline-1.jpg",
+   "canprev-choline-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Heme Iron, 60 Vegetable Capsules",
+  "slug": "canprev-heme-iron",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-heme-iron/",
+  "categories": [
+   "Iron"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-heme-iron-1.jpg",
+   "canprev-heme-iron-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev UTI Protect, 60 Vegetable Capsules",
+  "slug": "canprev-uti-protect",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-uti-protect/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-uti-protect-1.jpg",
+   "canprev-uti-protect-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Adapto Chill, 90 Vegetable Capsules",
+  "slug": "canprev-adapto-chill",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-adapto-chill/",
+  "categories": [
+   "Stress Support"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-adapto-chill-1.jpg",
+   "canprev-adapto-chill-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Magnesium Full Spectrum, 120 Vegetable Capsules",
+  "slug": "canprev-magnesium-full-spectrum",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-magnesium-full-spectrum/",
+  "categories": [
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-magnesium-full-spectrum-1.jpg",
+   "canprev-magnesium-full-spectrum-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Magnesium Threonate, 120 Vegetable Capsules",
+  "slug": "canprev-magnesium-threonate",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-magnesium-threonate/",
+  "categories": [
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-magnesium-threonate-1.jpg",
+   "canprev-magnesium-threonate-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Magnesium Citrate, 120 Vegetable Capsules",
+  "slug": "canprev-magnesium-citrate",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-magnesium-citrate/",
+  "categories": [
+   "Magnesium"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-magnesium-citrate-1.jpg",
+   "canprev-magnesium-citrate-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev TYPE II Collagen, 60 Vegetable Capsules",
+  "slug": "canprev-type-ii-collagen",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-type-ii-collagen/",
+  "categories": [
+   "Collagen",
+   "Gut &amp; Joint Support"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-type-ii-collagen-1.jpg",
+   "canprev-type-ii-collagen-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev BioPQQ®, 60 Vegetable Capsules",
+  "slug": "canprev-biopqq",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-biopqq/",
+  "categories": [
+   "Cognitive &amp; Neural"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-biopqq-1.jpg",
+   "canprev-biopqq-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Gut Repair, 90 Vegetable Capsules",
+  "slug": "canprev-gut-repair",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-gut-repair/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-gut-repair-1.jpg",
+   "canprev-gut-repair-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Berberine 500mg, 60 Vegetable Capsules",
+  "slug": "canprev-berberine-500mg",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-berberine-500mg/",
+  "categories": [
+   "Blood Sugar"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-berberine-500mg-1.jpg",
+   "canprev-berberine-500mg-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Liposomal Vitamin C Citrus Vanilla, 225 mL",
+  "slug": "liposomal-vitamin-c-citrus",
+  "permalink": "https://quiickmedicine.ca/product/details/liposomal-vitamin-c-citrus/",
+  "categories": [
+   "Vitamin C"
+  ],
+  "tags": [],
+  "files": [
+   "liposomal-vitamin-c-citrus-1.jpg",
+   "liposomal-vitamin-c-citrus-2.jpg"
+  ]
+ },
+ {
   "name": "CanPrev Muscle Rescue Powder, 196 g",
   "slug": "canprev-muscle-rescue-powder-2",
   "permalink": "https://quiickmedicine.ca/product/details/canprev-muscle-rescue-powder-2/",
@@ -422,6 +1676,20 @@
   "files": [
    "canprev-d3-2500iu-120-softgels-1.jpg",
    "canprev-d3-2500iu-120-softgels-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Pro-Biotik® Bowel Transit, 30 Vegetable Capsules",
+  "slug": "canprev-pro-biotik-bowel-transit",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-pro-biotik-bowel-transit/",
+  "categories": [
+   "Digestive Aid &amp; Probiotics",
+   "Probiotics"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-pro-biotik-bowel-transit-1.jpg",
+   "canprev-pro-biotik-bowel-transit-2.jpg"
   ]
  },
  {
@@ -1162,6 +2430,19 @@
   "files": [
    "canprev-l-theanine-1.jpg",
    "canprev-l-theanine-2.jpg"
+  ]
+ },
+ {
+  "name": "CanPrev Vitamin A Drops, 15 mL",
+  "slug": "canprev-vitamin-a-drops-15-ml",
+  "permalink": "https://quiickmedicine.ca/product/details/canprev-vitamin-a-drops-15-ml/",
+  "categories": [
+   "Supplements"
+  ],
+  "tags": [],
+  "files": [
+   "canprev-vitamin-a-drops-15-ml-1.jpg",
+   "canprev-vitamin-a-drops-15-ml-2.jpg"
   ]
  },
  {
@@ -5920,6 +7201,48 @@
   ]
  },
  {
+  "name": "Organika Belli-Bliss Fibre Complete Lemon Lime, 10&#215;15 g",
+  "slug": "belli-bliss-fibre-complete-3",
+  "permalink": "https://quiickmedicine.ca/product/details/belli-bliss-fibre-complete-3/",
+  "categories": [
+   "Constipation &amp; Gut Health",
+   "Fiber and Laxatives"
+  ],
+  "tags": [],
+  "files": [
+   "belli-bliss-fibre-complete-3-1.jpg",
+   "belli-bliss-fibre-complete-3-2.jpg"
+  ]
+ },
+ {
+  "name": "Organika Belli-Bliss Fibre Complete, Unflavoured, 10x14g",
+  "slug": "belli-bliss-fibre-complete-4",
+  "permalink": "https://quiickmedicine.ca/product/details/belli-bliss-fibre-complete-4/",
+  "categories": [
+   "Constipation &amp; Gut Health",
+   "Fiber and Laxatives"
+  ],
+  "tags": [],
+  "files": [
+   "belli-bliss-fibre-complete-4-1.jpg",
+   "belli-bliss-fibre-complete-4-2.jpg"
+  ]
+ },
+ {
+  "name": "Organika Belli-Bliss Fibre Complete Raspberry, 10x15g",
+  "slug": "organika-belli-bliss-fibre",
+  "permalink": "https://quiickmedicine.ca/product/details/organika-belli-bliss-fibre/",
+  "categories": [
+   "Constipation &amp; Gut Health",
+   "Fiber and Laxatives"
+  ],
+  "tags": [],
+  "files": [
+   "organika-belli-bliss-fibre-1.jpg",
+   "organika-belli-bliss-fibre-2.jpg"
+  ]
+ },
+ {
   "name": "Organika All Day Protein Hydrator, Wild Raspberry, 650 g",
   "slug": "all-day-protein-hydrator-3",
   "permalink": "https://quiickmedicine.ca/product/details/all-day-protein-hydrator-3/",
@@ -6260,6 +7583,48 @@
   "files": [
    "organika-advanced-b-complex-1.jpg",
    "organika-advanced-b-complex-2.jpg"
+  ]
+ },
+ {
+  "name": "Organika Belli-Bliss Fibre Complete Lemon Lime, 450g",
+  "slug": "fibre-complete-lemon-lime",
+  "permalink": "https://quiickmedicine.ca/product/details/fibre-complete-lemon-lime/",
+  "categories": [
+   "Constipation &amp; Gut Health",
+   "Fiber and Laxatives"
+  ],
+  "tags": [],
+  "files": [
+   "fibre-complete-lemon-lime-1.jpg",
+   "fibre-complete-lemon-lime-2.jpg"
+  ]
+ },
+ {
+  "name": "Organika Belli-Bliss Fibre Complete Unflavoured, 420g",
+  "slug": "belli-bliss-fibre-complete-2",
+  "permalink": "https://quiickmedicine.ca/product/details/belli-bliss-fibre-complete-2/",
+  "categories": [
+   "Constipation &amp; Gut Health",
+   "Fiber and Laxatives"
+  ],
+  "tags": [],
+  "files": [
+   "belli-bliss-fibre-complete-2-1.jpg",
+   "belli-bliss-fibre-complete-2-2.jpg"
+  ]
+ },
+ {
+  "name": "Organika Belli-Bliss Fibre Complete Raspberry, 450 g",
+  "slug": "belli-bliss-fibre-complete",
+  "permalink": "https://quiickmedicine.ca/product/details/belli-bliss-fibre-complete/",
+  "categories": [
+   "Constipation &amp; Gut Health",
+   "Fiber and Laxatives"
+  ],
+  "tags": [],
+  "files": [
+   "belli-bliss-fibre-complete-1.jpg",
+   "belli-bliss-fibre-complete-2.jpg"
   ]
  },
  {
@@ -6886,7 +8251,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals NAC N-Acetyl-L-Cysteine, 90 Tablets",
+  "name": "Bioclinic Naturals NAC N-Acetyl-L-Cysteine 1000 mg, 90 Tablets",
   "slug": "nac-n-acetyl-l-cysteine",
   "permalink": "https://quiickmedicine.ca/product/details/nac-n-acetyl-l-cysteine/",
   "categories": [
@@ -6900,7 +8265,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals PreFoundation, 90 Vegetarian Capsules",
+  "name": "Bioclinic Naturals PreFoundation Prenatal Multivitamin, 90 Vegetarian Capsules",
   "slug": "bioclinic-naturals-prefoundation",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-prefoundation/",
   "categories": [
@@ -6914,7 +8279,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Berberine LipoMicel, 60 Liquid Softgels",
+  "name": "Bioclinic Naturals Berberine LipoMicel 500 mg, 60 Liquid Softgels",
   "slug": "berberine-lipomicel",
   "permalink": "https://quiickmedicine.ca/product/details/berberine-lipomicel/",
   "categories": [
@@ -6927,7 +8292,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals ElementAll Biological Diet Chocolate, 1404 g",
+  "name": "Bioclinic Naturals ElementAll Biological Diet Chocolate Powder, 1404 g",
   "slug": "elementall-biological-diet-2",
   "permalink": "https://quiickmedicine.ca/product/details/elementall-biological-diet-2/",
   "categories": [
@@ -6941,7 +8306,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals OptiMega-3, 180 Enteripure Softgels",
+  "name": "Bioclinic Naturals OptiMega-3 Omega-3 Fish Oil, 180 Enteripure Softgels",
   "slug": "bioclinic-naturals-optimega-3",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-optimega-3/",
   "categories": [],
@@ -6952,7 +8317,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals ElementAll Biological Diet, Vanilla Coconut, 1350 g",
+  "name": "Bioclinic Naturals ElementAll Biological Diet Vanilla Coconut Powder, 1350 g",
   "slug": "elementall-biological-diet",
   "permalink": "https://quiickmedicine.ca/product/details/elementall-biological-diet/",
   "categories": [
@@ -6966,7 +8331,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Vitamin K2, D3 and A Liquid, 30 mL",
+  "name": "Bioclinic Naturals Vitamin K2, D3 and A Liquid Drops, 30 mL",
   "slug": "vitamin-k2-d3-and-a-liquid",
   "permalink": "https://quiickmedicine.ca/product/details/vitamin-k2-d3-and-a-liquid/",
   "categories": [
@@ -6979,7 +8344,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Vaso-NiOx, 225 g",
+  "name": "Bioclinic Naturals Vaso-NiOx Beetroot Nitric Oxide Powder, Berry, 225 g",
   "slug": "bioclinic-naturals-vaso-niox",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-vaso-niox/",
   "categories": [
@@ -6993,7 +8358,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals L-Taurine, 450 g",
+  "name": "Bioclinic Naturals L-Taurine 3 g Amino Acid Powder, 450 g",
   "slug": "bioclinic-naturals-l-taurine",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-l-taurine/",
   "categories": [
@@ -7007,7 +8372,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Glutathione LipoMicel, 60 Liquid Softgels",
+  "name": "Bioclinic Naturals Glutathione LipoMicel 300 mg, 60 Liquid Softgels",
   "slug": "glutathione-lipomicel",
   "permalink": "https://quiickmedicine.ca/product/details/glutathione-lipomicel/",
   "categories": [
@@ -7035,7 +8400,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals OptiMega-3 with Vitamin D3, 90 Enteripure Softgels",
+  "name": "Bioclinic Naturals OptiMega-3 Omega-3 Fish Oil with Vitamin D3, 90 Enteripure Softgels",
   "slug": "optimega-3-with-vitamin-d3",
   "permalink": "https://quiickmedicine.ca/product/details/optimega-3-with-vitamin-d3/",
   "categories": [],
@@ -7046,7 +8411,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Mito AMP, 60 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Mito AMP Cognitive Support, 60 Vegetarian Capsules",
   "slug": "bioclinic-naturals-mito-amp",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-mito-amp/",
   "categories": [
@@ -7059,7 +8424,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals L-Arginine 1000 mg, 60 Tablets",
+  "name": "Bioclinic Naturals L-Arginine 1000 mg Amino Acid, 60 Tablets",
   "slug": "bioclinic-naturals-l-arginine",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-l-arginine/",
   "categories": [
@@ -7073,7 +8438,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Vitamin D3 &#38; K2, 60 Softgels",
+  "name": "Bioclinic Naturals Vitamin D3 1000 IU &#38; K2 120 mcg, 60 Softgels",
   "slug": "vitamin-d3-k2",
   "permalink": "https://quiickmedicine.ca/product/details/vitamin-d3-k2/",
   "categories": [
@@ -7086,7 +8451,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals R5P 50 mg, 30 Vegetarian Capsules",
+  "name": "Bioclinic Naturals R5P Riboflavin 5-Phosphate Vitamin B2 50 mg, 30 Vegetarian Capsules",
   "slug": "bioclinic-naturals-r5p-50-mg",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-r5p-50-mg/",
   "categories": [
@@ -7099,7 +8464,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Sereni-Pro, 90 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Sereni-Pro Herbal Adaptogen Formula, 90 Vegetarian Capsules",
   "slug": "bioclinic-naturals-sereni-pro",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-sereni-pro/",
   "categories": [
@@ -7113,7 +8478,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Dolor Ease with Theracurmin and InflamRelief Complex, 120 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Dolor Ease Joint Support with Theracurmin &#38; InflamRelief, 120 Vegetarian Capsules",
   "slug": "dolor-ease-with-theracurmin",
   "permalink": "https://quiickmedicine.ca/product/details/dolor-ease-with-theracurmin/",
   "categories": [
@@ -7127,7 +8492,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals GABA-Pro 100 mg, 90 Vegetarian Capsules",
+  "name": "Bioclinic Naturals GABA-Pro 100 mg PharmaGABA, 90 Vegetarian Capsules",
   "slug": "gaba-pro-100-mg",
   "permalink": "https://quiickmedicine.ca/product/details/gaba-pro-100-mg/",
   "categories": [
@@ -7141,7 +8506,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals GD Relief, 90 Vegetarian Capsules",
+  "name": "Bioclinic Naturals GD Relief Digestive Enzymes 375 mg, 90 Vegetarian Capsules",
   "slug": "bioclinic-naturals-gd-relief",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-gd-relief/",
   "categories": [
@@ -7155,7 +8520,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Inspir-Action, 60 Tablets",
+  "name": "Bioclinic Naturals Inspir-Action Respiratory Support, 60 Tablets",
   "slug": "bioclinic-naturals-inspir-action",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-inspir-action/",
   "categories": [
@@ -7168,7 +8533,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals BioClear Nutritional Drink Mix Powder, 1 kg",
+  "name": "Bioclinic Naturals BioClear Nutritional Drink Mix Plant Protein Powder, 1 kg",
   "slug": "bioclear-nutritional-drink-mix",
   "permalink": "https://quiickmedicine.ca/product/details/bioclear-nutritional-drink-mix/",
   "categories": [
@@ -7182,7 +8547,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Calm-Pro 100 mg Tropical Breeze Chewable, 90 Chewable Tablets",
+  "name": "Bioclinic Naturals Calm-Pro L-Theanine 100 mg, Tropical Breeze, 90 Chewable Tablets",
   "slug": "calm-pro-100-mg-tropical-breeze",
   "permalink": "https://quiickmedicine.ca/product/details/calm-pro-100-mg-tropical-breeze/",
   "categories": [
@@ -7196,7 +8561,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Phosphatidylserine 100 mg, 60 Softgels",
+  "name": "Bioclinic Naturals Phosphatidylserine 100 mg Soy-Free, 60 Softgels",
   "slug": "phosphatidylserine-100-mg",
   "permalink": "https://quiickmedicine.ca/product/details/phosphatidylserine-100-mg/",
   "categories": [
@@ -7210,7 +8575,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals L-Tyrosine 5000 mg, 250 g",
+  "name": "Bioclinic Naturals L-Tyrosine 5000 mg Amino Acid Powder, 250 g",
   "slug": "bioclinic-naturals-l-tyrosine",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-l-tyrosine/",
   "categories": [
@@ -7224,7 +8589,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals NEM 500 mg, 60 Vegetarian Capsules",
+  "name": "Bioclinic Naturals NEM Natural Eggshell Membrane 500 mg, 60 Vegetarian Capsules",
   "slug": "bioclinic-naturals-nem-500-mg",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-nem-500-mg/",
   "categories": [
@@ -7238,7 +8603,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals NMN 150 mg, 60 Vegetarian Capsules",
+  "name": "Bioclinic Naturals NMN (Nicotinamide Mononucleotide) 150 mg, 60 Vegetarian Capsules",
   "slug": "bioclinic-naturals-nmn-150-mg",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-nmn-150-mg/",
   "categories": [
@@ -7251,7 +8616,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Benfotiamine Plus Sulbutiamine, 30 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Benfotiamine Plus Sulbutiamine Vitamin B1, 30 Vegetarian Capsules",
   "slug": "benfotiamine-plus-sulbutiamine",
   "permalink": "https://quiickmedicine.ca/product/details/benfotiamine-plus-sulbutiamine/",
   "categories": [
@@ -7278,7 +8643,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Probiotic-Pro BB536 10 Billion, 60 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Probiotic-Pro BB536 10 Billion CFU, 60 Vegetarian Capsules",
   "slug": "probiotic-pro-bb536-10-billion",
   "permalink": "https://quiickmedicine.ca/product/details/probiotic-pro-bb536-10-billion/",
   "categories": [
@@ -7292,7 +8657,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals BioFoundation-G Multiple Vitamin &#38; Mineral Formula, 180 Tablets",
+  "name": "Bioclinic Naturals BioFoundation-G Multivitamin &#38; Mineral Formula, 180 Tablets",
   "slug": "biofoundation-g-multiple",
   "permalink": "https://quiickmedicine.ca/product/details/biofoundation-g-multiple/",
   "categories": [
@@ -7305,7 +8670,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Pantethine 450 mg, 60 Softgels",
+  "name": "Bioclinic Naturals Pantethine 450 mg (Vitamin B5), 60 Softgels",
   "slug": "bioclinic-naturals-pantethine",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-pantethine/",
   "categories": [
@@ -7319,7 +8684,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals NAC &#38; ALA, 90 Capsules",
+  "name": "Bioclinic Naturals NAC &#38; ALA 250 mg / 100 mg, 90 Capsules",
   "slug": "bioclinic-naturals-nac-ala",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-nac-ala/",
   "categories": [
@@ -7333,7 +8698,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals CoQ10 400 mg, 30 Softgels",
+  "name": "Bioclinic Naturals CoQ10 (Coenzyme Q10) 400 mg, 30 Softgels",
   "slug": "bioclinic-naturals-coq10-400-mg",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-coq10-400-mg/",
   "categories": [
@@ -7347,7 +8712,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals PQQ-10, 60 Softgels",
+  "name": "Bioclinic Naturals PQQ-10 with CoQ10 200 mg, 60 Softgels",
   "slug": "bioclinic-naturals-pqq-10",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-pqq-10/",
   "categories": [
@@ -7361,7 +8726,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Somno-Pro L-Theanine 5-HTP Melatonin, 90 Enteric Coated Softgels",
+  "name": "Bioclinic Naturals Somno-Pro L-Theanine, 5-HTP &#38; Melatonin, 90 Enteric-Coated Softgels",
   "slug": "somno-pro-l-theanine-5-htp",
   "permalink": "https://quiickmedicine.ca/product/details/somno-pro-l-theanine-5-htp/",
   "categories": [
@@ -7375,7 +8740,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Shiitake, 60 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Shiitake Mushroom 500 mg, 60 Vegetarian Capsules",
   "slug": "bioclinic-naturals-shiitake",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-shiitake/",
   "categories": [
@@ -7388,7 +8753,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals CoQ10 200 mg, 60 Softgels",
+  "name": "Bioclinic Naturals CoQ10 (Coenzyme Q10) 200 mg, 60 Softgels",
   "slug": "bioclinic-naturals-coq10-200-mg",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-coq10-200-mg/",
   "categories": [
@@ -7402,7 +8767,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Children&#8217;s Multi-Probiotic, 60 g",
+  "name": "Bioclinic Naturals Children&#8217;s Multi-Probiotic 3 Billion CFU, 60 g Powder",
   "slug": "childrens-multi-probiotic",
   "permalink": "https://quiickmedicine.ca/product/details/childrens-multi-probiotic/",
   "categories": [
@@ -7416,7 +8781,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals OptiMega-3 Vitamin D3 Lemon Meringue Liquid, 200 mL",
+  "name": "Bioclinic Naturals OptiMega-3 Omega-3 Fish Oil with Vitamin D3, Lemon Meringue, 200 mL",
   "slug": "optimega-3-vitamin-d3",
   "permalink": "https://quiickmedicine.ca/product/details/optimega-3-vitamin-d3/",
   "categories": [],
@@ -7427,7 +8792,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Saffron Extract 28 mg, 60 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Saffron Extract 28 mg (Affron), 60 Vegetarian Capsules",
   "slug": "saffron-extract",
   "permalink": "https://quiickmedicine.ca/product/details/saffron-extract/",
   "categories": [
@@ -7441,7 +8806,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Saffron Extract 28 mg, 30 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Saffron Extract 28 mg (Affron), 30 Vegetarian Capsules",
   "slug": "saffron-extract-28-mg",
   "permalink": "https://quiickmedicine.ca/product/details/saffron-extract-28-mg/",
   "categories": [
@@ -7455,7 +8820,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Saccharomyces Boulardii, 30 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Saccharomyces Boulardii 10 Billion CFU, 30 Vegetarian Capsules",
   "slug": "saccharomyces-boulardii",
   "permalink": "https://quiickmedicine.ca/product/details/saccharomyces-boulardii/",
   "categories": [
@@ -7496,13 +8861,13 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Omega-3 Fish Oil 1000 mg 180 softgels",
+  "name": "Nature&#8217;s Bounty Omega-3 Fish Oil 1000 mg, 180 Softgels",
   "slug": "natures-bounty-omega-3-fish-oil-1000-mg-180-softgels",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-omega-3-fish-oil-1000-mg-180-softgels/",
   "categories": [
+   "Brain Health &amp; Support",
    "Cardiovascular Support",
-   "Fish oils",
-   "Joint and Arthritis Pain"
+   "Fish oils"
   ],
   "tags": [],
   "files": [
@@ -15935,7 +17300,7 @@
   "files": []
  },
  {
-  "name": "BioClinic Naturals Magtein Magnesium L-Threonate, 90 Capsules",
+  "name": "Bioclinic Naturals Magtein Magnesium L-Threonate, 90 Vegetarian Capsules",
   "slug": "bioclinic-magtein-magnesium",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-magtein-magnesium/",
   "categories": [
@@ -15947,7 +17312,7 @@
   "files": []
  },
  {
-  "name": "BioClinic Naturals P-5-P Pyridoxal 5&#8242;-Phosphate 50 mg, 30 Veg Capsules",
+  "name": "Bioclinic Naturals P-5-P Pyridoxal 5&#8242;-Phosphate Vitamin B6 50 mg, 30 Vegetarian Capsules",
   "slug": "bioclinic-naturals-p-5-p",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-p-5-p/",
   "categories": [
@@ -15962,7 +17327,7 @@
   ]
  },
  {
-  "name": "BioClinic Naturals Activated Charcoal Capsules 250 mg, 90 Softgels",
+  "name": "Bioclinic Naturals Activated Charcoal 250 mg – 90 Softgels",
   "slug": "bioclinic-activated-charcoal",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-activated-charcoal/",
   "categories": [
@@ -15975,7 +17340,7 @@
   ]
  },
  {
-  "name": "BioClinic Naturals 5-HTP Time Release 100 mg, 60 Capsules",
+  "name": "Bioclinic Naturals 5-HTP Time Release 100 mg – 60 Caplets",
   "slug": "bioclinic-naturals-5-htp",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-5-htp/",
   "categories": [
@@ -16299,7 +17664,7 @@
   ]
  },
  {
-  "name": "Nature’s Bounty Gentle Iron 28 mg Capsules, 90 Capsules",
+  "name": "Nature&#8217;s Bounty Gentle Iron 28 mg, 90 Capsules",
   "slug": "bounty-gentle-iron-90",
   "permalink": "https://quiickmedicine.ca/product/details/bounty-gentle-iron-90/",
   "categories": [
@@ -16313,7 +17678,7 @@
   ]
  },
  {
-  "name": "Nature’s Bounty Gentle Iron 28 mg Capsules, 150 Capsules",
+  "name": "Nature&#8217;s Bounty Gentle Iron 28 mg, 150 Capsules",
   "slug": "natures-bounty-gentle-iron-28mg",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-gentle-iron-28mg/",
   "categories": [
@@ -17773,7 +19138,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals EMIQ® Activated Quercetin, 60 Veg Capsules",
+  "name": "Bioclinic Naturals EMIQ Activated Quercetin 50 mg – 60 Veg Capsules",
   "slug": "emiq-activated-quercetin",
   "permalink": "https://quiickmedicine.ca/product/details/emiq-activated-quercetin/",
   "categories": [
@@ -17786,7 +19151,7 @@
   "files": []
  },
  {
-  "name": "Bioclinic Naturals Ashwagandha 600 mg, 60 Veg Capsules",
+  "name": "Bioclinic Naturals KSM-66 Ashwagandha 600 mg – 60 Veg Capsules",
   "slug": "ashwagandha-600mg-stress-relief",
   "permalink": "https://quiickmedicine.ca/product/details/ashwagandha-600mg-stress-relief/",
   "categories": [
@@ -17802,7 +19167,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Berberine 500 mg – Blood Sugar Support, 90 Veg Capsules",
+  "name": "Bioclinic Naturals Berberine HCl 500 mg – 90 Veg Capsules",
   "slug": "berberine-blood-sugar-support",
   "permalink": "https://quiickmedicine.ca/product/details/berberine-blood-sugar-support/",
   "categories": [
@@ -17815,7 +19180,7 @@
   "files": []
  },
  {
-  "name": "Bioclinic Naturals Liposomal Vitamin C 1000 mg, 90 Softgels",
+  "name": "Bioclinic Naturals Liposomal Vitamin C 1000 mg per Serving – 90 Softgels",
   "slug": "liposomal-vitamin-c-1000mg",
   "permalink": "https://quiickmedicine.ca/product/details/liposomal-vitamin-c-1000mg/",
   "categories": [
@@ -17829,7 +19194,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Vitamin D3 Drops 1000 IU, 15 mL",
+  "name": "Bioclinic Naturals Vitamin D3 Drops 1000 IU per Drop – 15 mL",
   "slug": "vitamin-d3-drops-1000iu",
   "permalink": "https://quiickmedicine.ca/product/details/vitamin-d3-drops-1000iu/",
   "categories": [
@@ -17843,7 +19208,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals OptiMega-3 Q10, 60 Softgels",
+  "name": "Bioclinic Naturals OptiMega-3 Q10 – Omega-3 + CoQ10, 60 Softgels",
   "slug": "optimega-3-q10-omega-3-coq10",
   "permalink": "https://quiickmedicine.ca/product/details/optimega-3-q10-omega-3-coq10/",
   "categories": [
@@ -17872,7 +19237,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Mito Motile – Male Fertility Support, 60 Packets",
+  "name": "Bioclinic Naturals Mito Motile Male Wellness Kit – 60 Packets",
   "slug": "motile-male-fertility-support",
   "permalink": "https://quiickmedicine.ca/product/details/motile-male-fertility-support/",
   "categories": [],
@@ -17880,7 +19245,7 @@
   "files": []
  },
  {
-  "name": "Bioclinic Naturals Opti Ova Female Wellness Kit – Fertility Support, 60 Packets",
+  "name": "Bioclinic Naturals Opti Ova Female Wellness Kit – 60 Packets",
   "slug": "opti-ova-fertility-support",
   "permalink": "https://quiickmedicine.ca/product/details/opti-ova-fertility-support/",
   "categories": [
@@ -17891,7 +19256,7 @@
   "files": []
  },
  {
-  "name": "Bioclinic Naturals ThyroVantage HT – Thyroid Support Supplement, 90 Veg Capsules",
+  "name": "Bioclinic Naturals ThyroVantage HT Thyroid Support – 90 Veg Capsules",
   "slug": "thyrovantage-ht-thyroid-support",
   "permalink": "https://quiickmedicine.ca/product/details/thyrovantage-ht-thyroid-support/",
   "categories": [
@@ -17902,7 +19267,7 @@
   "files": []
  },
  {
-  "name": "Bioclinic Naturals Resveratrol 250mg, 60 Veg Capsules",
+  "name": "Bioclinic Naturals Trans-Resveratrol 250 mg – 60 Veg Capsules",
   "slug": "resveratrol-antioxidant-support",
   "permalink": "https://quiickmedicine.ca/product/details/resveratrol-antioxidant-support/",
   "categories": [
@@ -17916,7 +19281,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals PEA (Palmitoylethanolamide) 90 Veg Capsules",
+  "name": "Bioclinic Naturals PEA (Palmitoylethanolamide) 400 mg – 90 Veg Capsules",
   "slug": "pea-supplement-nerve-pain",
   "permalink": "https://quiickmedicine.ca/product/details/pea-supplement-nerve-pain/",
   "categories": [
@@ -17931,7 +19296,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals MenoVantage Phyto-Estrogen, 90 Veg Capsules",
+  "name": "Bioclinic Naturals MenoVantage PE Phyto-Estrogen – 90 Veg Capsules",
   "slug": "menovantage-pe-menopause-support",
   "permalink": "https://quiickmedicine.ca/product/details/menovantage-pe-menopause-support/",
   "categories": [
@@ -17945,7 +19310,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Mitochondrial Formula, 81 gm Powder",
+  "name": "Bioclinic Naturals Mitochondrial Formula Stimulant-Free – 81 g Watermelon Powder",
   "slug": "mitochondrial-formula-energy",
   "permalink": "https://quiickmedicine.ca/product/details/mitochondrial-formula-energy/",
   "categories": [
@@ -17972,7 +19337,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Probiotic Pro 12, 60 Veg Capsules",
+  "name": "Bioclinic Naturals Probiotic-Pro12 – 12 Billion CFU, 60 Veg Capsules",
   "slug": "probiotic-pro-12-gut-health",
   "permalink": "https://quiickmedicine.ca/product/details/probiotic-pro-12-gut-health/",
   "categories": [
@@ -18013,7 +19378,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals PCOS Care – Myo-Inositol 40:1",
+  "name": "Bioclinic Naturals PCOS Care – Myo-Inositol 40:1, 129 g Powder",
   "slug": "pcos-care-myo-inositol-401",
   "permalink": "https://quiickmedicine.ca/product/details/pcos-care-myo-inositol-401/",
   "categories": [
@@ -18024,17 +19389,17 @@
   "files": []
  },
  {
-  "name": "Bioclinic Naturals Melatonin Time Release 3 mg Tablets",
-  "slug": "melatonin-time-release-3mg",
-  "permalink": "https://quiickmedicine.ca/product/details/melatonin-time-release-3mg/",
+  "name": "Bioclinic Naturals Melatonin Time Release 5 mg – 60 Tablets",
+  "slug": "melatonin-time-release-5mg",
+  "permalink": "https://quiickmedicine.ca/product/details/melatonin-time-release-5mg/",
   "categories": [
    "Melatonin",
    "Vitamins and Minerals"
   ],
   "tags": [],
   "files": [
-   "melatonin-time-release-3mg-1.jpg",
-   "melatonin-time-release-3mg-2.jpg"
+   "melatonin-time-release-5mg-1.jpg",
+   "melatonin-time-release-5mg-2.jpg"
   ]
  },
  {
@@ -18054,7 +19419,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Iron Bisglycinate 45 mg 60 Veg Capsules",
+  "name": "Bioclinic Naturals Iron Bisglycinate 45 mg – 60 Veg Capsules",
   "slug": "bioclinic-iron-bisglycinate-45mg",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-iron-bisglycinate-45mg/",
   "categories": [
@@ -18068,7 +19433,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Magnesium CitraMal® 150 mg 90 Veg Capsules",
+  "name": "Bioclinic Naturals Magnesium CitraMal 150 mg – 90 Veg Capsules",
   "slug": "bioclinic-magnesium-citramal-150mg",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-magnesium-citramal-150mg/",
   "categories": [
@@ -18095,7 +19460,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Magnesium Bisglycinate 200 mg Capsules",
+  "name": "Bioclinic Naturals Magnesium Bisglycinate 200 mg – 120 Veg Capsules",
   "slug": "bioclinic-magnesium-bisglycinate-200mg",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-magnesium-bisglycinate-200mg/",
   "categories": [
@@ -18109,7 +19474,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals CoQ10 200 mg Softgels",
+  "name": "Bioclinic Naturals CoQ10 200 mg – 30 Softgels",
   "slug": "bioclinic-naturals-coq10-200mg",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-coq10-200mg/",
   "categories": [
@@ -18124,7 +19489,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals GI Care Powder 120 gm",
+  "name": "Bioclinic Naturals GI Care – 120 g Mango Passion Fruit Powder",
   "slug": "bioclinic-naturals-gi-care-powder",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-gi-care-powder/",
   "categories": [
@@ -18139,7 +19504,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Organic Fibre-Pro 268 gm",
+  "name": "Bioclinic Naturals Organic Fibre-Pro – 268 g Tropical PHGG Powder",
   "slug": "bioclinic-organic-fibre-pro",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-organic-fibre-pro/",
   "categories": [
@@ -18152,7 +19517,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals EstroVantage EM 90 Veg Capsules",
+  "name": "Bioclinic Naturals EstroVantage EM Estrogen Modulator – 90 Veg Capsules",
   "slug": "bioclinic-naturals-estrovantage-em",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-estrovantage-em/",
   "categories": [],
@@ -18163,7 +19528,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals NAC 500 mg Capsules – N-Acetyl-L-Cysteine",
+  "name": "Bioclinic Naturals NAC 500 mg (N-Acetyl-L-Cysteine) – 90 Veg Capsules",
   "slug": "bioclinic-naturals-nac-500mg-capsules",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-nac-500mg-capsules/",
   "categories": [
@@ -18175,7 +19540,7 @@
   "files": []
  },
  {
-  "name": "Bioclinic Naturals Vitamin D3 1000 IU Softgels",
+  "name": "Bioclinic Naturals Vitamin D3 1000 IU (25 mcg) – 180 Softgels",
   "slug": "bioclinic-naturals-vitamin-d3-1000iu-softgels",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-vitamin-d3-1000iu-softgels/",
   "categories": [
@@ -18291,7 +19656,7 @@
   ]
  },
  {
-  "name": "BioClinic Naturals Creatine Monohydrate Powder, 300 g Unflavoured",
+  "name": "Bioclinic Naturals Creatine Monohydrate Powder – 300 g Unflavoured",
   "slug": "bioclinic-naturals-creatine-monohydrate-powder-300-g-unflavoured",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-creatine-monohydrate-powder-300-g-unflavoured/",
   "categories": [
@@ -18562,7 +19927,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals, PGX® Weight Loss Meal Replacement Double Chocolate, 1 kg",
+  "name": "Bioclinic Naturals PGX® Meal Replacement Powder – Double Chocolate, 1 kg",
   "slug": "bioclinic-naturals-pgx-weight-loss-meal-replacement-french-vanilla-1-kg-copy",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-pgx-weight-loss-meal-replacement-french-vanilla-1-kg-copy/",
   "categories": [
@@ -19332,7 +20697,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Enhanced B Complex, 60 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Enhanced B Complex – Active B Vitamins, 60 Veg Capsules",
   "slug": "bioclinic-naturals-enhanced-b-complex-60-vegetarian-capsules",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-enhanced-b-complex-60-vegetarian-capsules/",
   "categories": [
@@ -19974,7 +21339,7 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Oil of Oregano 1500mg, 90 Softgel",
+  "name": "Nature&#8217;s Bounty Oil of Oregano 1500 mg, 90 Softgels",
   "slug": "natures-bounty-oil-of-oregano-1500mg-90-softgel",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-oil-of-oregano-1500mg-90-softgel/",
   "categories": [
@@ -20046,7 +21411,7 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Garlic 1000mg, 100 Softgels",
+  "name": "Nature&#8217;s Bounty Odourless Garlic 1000 mg, 100 Softgels",
   "slug": "natures-bounty-garlic-1000mg-100-softgels",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-garlic-1000mg-100-softgels/",
   "categories": [
@@ -20241,18 +21606,6 @@
   ]
  },
  {
-  "name": "Genestra D-Mulsion 1000, 30 mL",
-  "slug": "genestra-d-mulsion-1000-30-ml",
-  "permalink": "https://quiickmedicine.ca/product/details/genestra-d-mulsion-1000-30-ml/",
-  "categories": [
-   "Vitamins D3"
-  ],
-  "tags": [],
-  "files": [
-   "genestra-d-mulsion-1000-30-ml-1.jpg"
-  ]
- },
- {
   "name": "NFH B-Complex SAP, 60 Capsules",
   "slug": "nfh-b-complex-sap-60-capsules",
   "permalink": "https://quiickmedicine.ca/product/details/nfh-b-complex-sap-60-capsules/",
@@ -20277,7 +21630,7 @@
   ]
  },
  {
-  "name": "Bioclinic ThyroVantage HT, 90 Vegetarian Capsules",
+  "name": "Bioclinic Naturals ThyroVantage HT Thyroid Support – 90 Vegetarian Capsules",
   "slug": "bioclinic-thyrovantage-ht-90-vegetarian-capsules",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-thyrovantage-ht-90-vegetarian-capsules/",
   "categories": [
@@ -20289,7 +21642,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals CortAlign, 30 Tablets",
+  "name": "Bioclinic Naturals CortAlign Stress Manager – 30 Tablets",
   "slug": "bioclinic-naturals-cortalign-30-tablets",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-cortalign-30-tablets/",
   "categories": [
@@ -20410,7 +21763,7 @@
   ]
  },
  {
-  "name": "Bioclinic Urinary-Pro, 60 Tablets",
+  "name": "Bioclinic Naturals Urinary-Pro – 60 Tablets",
   "slug": "bioclinic-urinary-pro-60-tablets",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-urinary-pro-60-tablets/",
   "categories": [
@@ -20485,7 +21838,7 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Vitamin B 12 2500mcg, 120 Microtablets",
+  "name": "Nature&#8217;s Bounty Vitamin B12 2500 mcg, 120 Microtablets",
   "slug": "natures-bounty-vitamin-b-12-2500mcg-120-microtablets",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-vitamin-b-12-2500mcg-120-microtablets/",
   "categories": [
@@ -20497,7 +21850,7 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Vitamin B 12 2500mcg, 50 Microtablets",
+  "name": "Nature&#8217;s Bounty Vitamin B12 2500 mcg, 50 Microtablets",
   "slug": "natures-bounty-vitamin-b-12-2500mcg-50-microtablets",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-vitamin-b-12-2500mcg-50-microtablets/",
   "categories": [
@@ -20680,20 +22033,6 @@
   "tags": [],
   "files": [
    "pure-encapsulations-ashwagandha-120-capsules-1.jpg"
-  ]
- },
- {
-  "name": "Genestra D‑Mulsion 2500 Vitamin D3 Drops, 30 mL",
-  "slug": "genestra-d-mulsion-2500-30-ml",
-  "permalink": "https://quiickmedicine.ca/product/details/genestra-d-mulsion-2500-30-ml/",
-  "categories": [
-   "Vitamin D",
-   "Vitamins D3"
-  ],
-  "tags": [],
-  "files": [
-   "genestra-d-mulsion-2500-30-ml-1.jpg",
-   "genestra-d-mulsion-2500-30-ml-2.jpg"
   ]
  },
  {
@@ -21671,11 +23010,12 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Vitamin B 12 1000mcg, 100 Coated Tablets",
+  "name": "Nature&#8217;s Bounty Vitamin B12 1000 mcg, 100 Coated Tablets",
   "slug": "natures-bounty-vitamin-b-12-1000mcg-100-coated-tablets",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-vitamin-b-12-1000mcg-100-coated-tablets/",
   "categories": [
-   "Vitamin B"
+   "Vitamin B",
+   "Vitamin B12"
   ],
   "tags": [],
   "files": [
@@ -21683,7 +23023,7 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Fenugreek 610mg, 100 Capsules",
+  "name": "Nature&#8217;s Bounty Fenugreek 610 mg, 100 Capsules",
   "slug": "natures-bounty-fenugreek-610mg-100-capsules",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-fenugreek-610mg-100-capsules/",
   "categories": [
@@ -21695,7 +23035,7 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Turmeric Curcumin 450mg, 120 Capsules",
+  "name": "Nature&#8217;s Bounty Turmeric Curcumin 450 mg, 120 Capsules",
   "slug": "natures-bounty-turmeric-curcumin-450mg-120-capsules",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-turmeric-curcumin-450mg-120-capsules/",
   "categories": [
@@ -21732,7 +23072,7 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Garlic 2000mg, 200 Tablets",
+  "name": "Nature&#8217;s Bounty Garlic 2000 mg, 200 Tablets",
   "slug": "natures-bounty-garlic-2000mg-200-tablets",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-garlic-2000mg-200-tablets/",
   "categories": [
@@ -22563,7 +23903,7 @@
   ]
  },
  {
-  "name": "Bioclinic Magnesium Bisglycinate, 120 g Powder",
+  "name": "Bioclinic Naturals Magnesium Bisglycinate 200 mg – 120 g Powder",
   "slug": "bioclinic-magnesium-bisglycinate-120-g-powder",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-magnesium-bisglycinate-120-g-powder/",
   "categories": [
@@ -22576,7 +23916,7 @@
   ]
  },
  {
-  "name": "Bioclinic ImmuneAlign™ with Astragalus and Reishi,  50 mL liquid",
+  "name": "Bioclinic Naturals ImmuneAlign with Astragalus and Reishi – 50 mL Liquid",
   "slug": "bioclinic-immunealign-with-astragalus-and-reishi-50-ml-liquid",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-immunealign-with-astragalus-and-reishi-50-ml-liquid/",
   "categories": [
@@ -22588,7 +23928,7 @@
   ]
  },
  {
-  "name": "Bioclinic ImmuneAlign™ with Astragalus and Reishi, 60 Softgels",
+  "name": "Bioclinic Naturals ImmuneAlign with Astragalus and Reishi – 60 Softgels",
   "slug": "immunealign-with-astragalus-and-reishi-60-softgels",
   "permalink": "https://quiickmedicine.ca/product/details/immunealign-with-astragalus-and-reishi-60-softgels/",
   "categories": [
@@ -22600,20 +23940,7 @@
   ]
  },
  {
-  "name": "Bioclinic PEA (Palmitoylethanolamide) 400 mg, 90 Veg Capsules",
-  "slug": "bioclinic-pea-palmitoylethanolamide-400-mg-90-veg-capsules",
-  "permalink": "https://quiickmedicine.ca/product/details/bioclinic-pea-palmitoylethanolamide-400-mg-90-veg-capsules/",
-  "categories": [
-   "Minerals"
-  ],
-  "tags": [],
-  "files": [
-   "bioclinic-pea-palmitoylethanolamide-400-mg-90-veg-capsules-1.jpg",
-   "bioclinic-pea-palmitoylethanolamide-400-mg-90-veg-capsules-2.jpg"
-  ]
- },
- {
-  "name": "Bioclinic Naturals, IB Care™, 60 Enteric Coated Softgels",
+  "name": "Bioclinic Naturals IB Care Peppermint, Oregano and Caraway Oils – 60 Enteric-Coated Softgels",
   "slug": "bioclinic-naturals-ib-care-60-enteric-coated-softgels",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-ib-care-60-enteric-coated-softgels/",
   "categories": [
@@ -23838,7 +25165,7 @@
   "files": []
  },
  {
-  "name": "Bioclinic Melatonin 5 mg Time Release, 60 Tablets",
+  "name": "Bioclinic Naturals Melatonin Time Release 5 mg – 60 Tablets",
   "slug": "bioclinic-melatonin-5-mg-time-release-60-tablets",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-melatonin-5-mg-time-release-60-tablets/",
   "categories": [
@@ -23850,7 +25177,7 @@
   ]
  },
  {
-  "name": "Bioclinic Probiotic-Pro12, 60 Veg Capsules",
+  "name": "Bioclinic Naturals Probiotic-Pro12 12 Billion CFU – 60 Vegetarian Capsules",
   "slug": "bioclinic-probiotic-pro12-60-veg-capsules",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-probiotic-pro12-60-veg-capsules/",
   "categories": [
@@ -23863,7 +25190,7 @@
   ]
  },
  {
-  "name": "BioClinic Naturals B12 5000 mcg Sublingual – 60 Tablets",
+  "name": "Bioclinic Naturals Vitamin B12 Methylcobalamin 5000 mcg – 60 Sublingual Tablets",
   "slug": "bioclinic-naturals-b12-methylcobalamin-5000-mcg-60-sublingual-tablets",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-b12-methylcobalamin-5000-mcg-60-sublingual-tablets/",
   "categories": [
@@ -23875,7 +25202,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Vitamin B12 Methylcobalamin 1000 mcg, 60 sublingual Tablets",
+  "name": "Bioclinic Naturals Vitamin B12 Methylcobalamin 1000 mcg – 60 Sublingual Tablets",
   "slug": "bioclinic-naturals-vitamin-b12-methylcobalamin-1000-mcg-60-sublingual-tablets",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-vitamin-b12-methylcobalamin-1000-mcg-60-sublingual-tablets/",
   "categories": [
@@ -23888,7 +25215,7 @@
   ]
  },
  {
-  "name": "Bioclinic Vitamin D3 Extra Strength 2500 IU, 90 Softgels",
+  "name": "Bioclinic Naturals Vitamin D3 Extra Strength 2500 IU – 90 Softgels",
   "slug": "vitamin-d3-extra-strength-2500-iu-90-softgels",
   "permalink": "https://quiickmedicine.ca/product/details/vitamin-d3-extra-strength-2500-iu-90-softgels/",
   "categories": [
@@ -23900,7 +25227,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals, PGX Weight Loss Meal Replacement French Vanilla, 1 kg",
+  "name": "Bioclinic Naturals PGX Meal Replacement French Vanilla – 1 kg Powder",
   "slug": "bioclinic-naturals-pgx-weight-loss-meal-replacement-french-vanilla-1-kg",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-pgx-weight-loss-meal-replacement-french-vanilla-1-kg/",
   "categories": [
@@ -23913,7 +25240,7 @@
   ]
  },
  {
-  "name": "Bioclinic Vitamin D3 Drops 1000 IU, 15 mL liquid",
+  "name": "Bioclinic Naturals Vitamin D3 Drops 1000 IU – 15 mL Liquid",
   "slug": "bioclinic-vitamin-d3-drops-1000-iu-15-ml-liquid",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-vitamin-d3-drops-1000-iu-15-ml-liquid/",
   "categories": [
@@ -23925,7 +25252,7 @@
   ]
  },
  {
-  "name": "Bioclinic Naturals Betaine HCI 500 mg with 100 mg of Fenugreek, 60 Vegetarian Capsules",
+  "name": "Bioclinic Naturals Betaine HCl 500 mg with Fenugreek 100 mg – 60 Vegetarian Capsules",
   "slug": "bioclinic-naturals-betaine-hci-500-mg-with-100-mg-of-fenugreek-60-vegetarian-capsules",
   "permalink": "https://quiickmedicine.ca/product/details/bioclinic-naturals-betaine-hci-500-mg-with-100-mg-of-fenugreek-60-vegetarian-capsules/",
   "categories": [
@@ -25263,10 +26590,11 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Magnesium Oxide 500 mg, 100 Coated tablets",
+  "name": "Nature&#8217;s Bounty Magnesium Oxide 500 mg, 100 Coated Tablets",
   "slug": "natures-bounty-magnesium-oxide-500-mg-100-coated-tablets",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-magnesium-oxide-500-mg-100-coated-tablets/",
   "categories": [
+   "Magnesium",
    "Minerals"
   ],
   "tags": [],
@@ -25275,7 +26603,7 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Biotin 2500 mcg, 100 Tablets",
+  "name": "Nature&#8217;s Bounty Biotin 2500 mcg, 100 Quick-Dissolve Tablets",
   "slug": "natures-bounty-biotin-2500-mcg-100-tablets",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-biotin-2500-mcg-100-tablets/",
   "categories": [
@@ -25287,7 +26615,7 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Omega-3 Fish oil 1200mg, 200 Softgels",
+  "name": "Nature&#8217;s Bounty Omega-3 Fish Oil 1200 mg, 200 Softgels",
   "slug": "natures-bounty-omega-3-fish-oil-1200mg-200-softgels",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-omega-3-fish-oil-1200mg-200-softgels/",
   "categories": [
@@ -25299,7 +26627,7 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Wild Salmon &#38; Fish oils 1000mg, 180 softgels",
+  "name": "Nature&#8217;s Bounty Wild Salmon &#38; Fish Oil 1000 mg, 180 Softgels",
   "slug": "natures-bounty-wild-salmon-fish-oils-1000mg-180-softgels",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-wild-salmon-fish-oils-1000mg-180-softgels/",
   "categories": [
@@ -25323,10 +26651,11 @@
   ]
  },
  {
-  "name": "Nature&#8217;s Bounty Milk Thistle 1000 mg, 50 softgels",
+  "name": "Nature&#8217;s Bounty Milk Thistle 1000 mg, 50 Softgels",
   "slug": "natures-bounty-milk-thistle-1000-mg-50-softgels",
   "permalink": "https://quiickmedicine.ca/product/details/natures-bounty-milk-thistle-1000-mg-50-softgels/",
   "categories": [
+   "Liver Support",
    "Natural/Herbal Product"
   ],
   "tags": [],
