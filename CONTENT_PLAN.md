@@ -128,3 +128,5 @@ NOT YET CONFIRMED (do NOT post until moved to CONFIRMED):
 - 2026-11-09: Best: how-to topics (medication label reel 19 reach, transfer how-to 16 IG / 12 FB). Worst: Sunday seasonal (4 reach) and product-heavy posts.
 - 2026-11-09: 0 saves, 0 shares, 0 FB link clicks, ~0 real comments. Put the FB tracked link in the first 2 lines; first comment = one-word answer question.
 - 2026-11-09: Avg reel watch 2.8 s (up from 1.8 s); diabetes reel held 5.0 s. Lead reels with a numbered how-to promise.
+- 2026-12-25: No feed posts Nov 16–Dec 24 (repo and Metricool); IG followers flat at 186 (−1 vs Nov 9). Posting resumed Dec 25, every 3 days.
+- 2026-12-25: Metricool post-level analytics returned no rows even for live November posts; verify the sync before judging formats.
