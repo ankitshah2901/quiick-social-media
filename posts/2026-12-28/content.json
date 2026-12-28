@@ -1,0 +1,36 @@
+{
+ "topic": "Questions to ask your pharmacist (new year medication checklist)",
+ "type": "education",
+ "badge": {"line1": "New Year", "line2": "Start 2027 informed"},
+ "headline": "Ask your",
+ "highlight": "Pharmacist!",
+ "subhead": "4 questions worth saving for 2027.",
+ "intro": "Starting a new medication, vitamin or cold product? These quick questions help you use it safely.",
+ "hero_icon": "message-question",
+ "icons": [
+  {"icon": "clock", "label": "When to take it"},
+  {"icon": "pill", "label": "What it mixes with"},
+  {"icon": "alert-triangle", "label": "What to watch for"}
+ ],
+ "panel_title": "Bring these to the counter",
+ "tiles": [
+  {"icon": "list-check", "label": "Your med list"},
+  {"icon": "notes", "label": "Your questions"},
+  {"icon": "alert-circle", "label": "Allergy info"}
+ ],
+ "cta_tag": "Ask our pharmacist!",
+ "hook_tag": "Save this",
+ "points": [
+  {"icon": "clock", "title": "When and how do I take it?", "body": "Ask about timing, food and how long to use it. Then read and follow the label.", "tip": "Set a phone reminder."},
+  {"icon": "pill", "title": "Will it mix with my meds?", "body": "Prescriptions, vitamins and natural health products can interact. Tell us everything you take.", "tip": "Bring your medication list.", "photo": "media/products/canprev-magnesium-bis-glycinate-200-mg-gentle-120-vegetable-capsules-1.jpg"},
+  {"icon": "alert-triangle", "title": "What should I watch for?", "body": "Ask which side effects are common and which mean you should call us or your doctor.", "tip": "Keep our number handy: 416-789-0100."},
+  {"icon": "temperature", "title": "How do I store it?", "body": "Some medicines need the fridge, others a cool, dry place. Bring old or expired meds to us for disposal.", "tip": "Skip the steamy bathroom cabinet."}
+ ],
+ "cta_title_1": "Got a question?",
+ "cta_title_2": "Just ask us.",
+ "cta_body": "Call, visit or ask at the counter. Our pharmacists are happy to help.",
+ "reel_hook": "4 questions to ask your pharmacist",
+ "caption_instagram": "4 questions to ask your pharmacist before 2027 💬\n\nLooking for a North York pharmacy near Yorkdale that takes time to answer your questions? Before you start any new medication, vitamin or cold product, ask: When and how do I take it? Will it mix with my other medications? What should I watch for? How do I store it? Our Toronto pharmacy team is happy to go through it with you.\n\n💾 Save this for your next pharmacy visit and send it to someone starting a new medication.\n\n🔗 Link in bio: quiickmedicine.ca\n📍 3250 Dufferin St #6, North York\n📞 416-789-0100\n\nFor general awareness only. Follow your healthcare professional's advice.\n\n#QuiickMedicine #NorthYork #PharmacyToronto #AskYourPharmacist #MedicationSafety",
+ "caption_facebook": "4 questions to ask your pharmacist before 2027 💬\n👉 https://quiickmedicine.ca/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-28-ask-your-pharmacist\n\nBefore you start any new medication, vitamin or cold product, ask: When and how do I take it? Will it mix with my other medications? What should I watch for? How do I store it? Our North York pharmacy team is happy to go through it with you. Save this for your next visit and share it with someone starting a new medication.\n\n📍 3250 Dufferin St #6, North York | 📞 416-789-0100\n\nFor general awareness only. Follow your healthcare professional's advice.\n\n#QuiickMedicine #NorthYork #PharmacyToronto",
+ "first_comment": "Which of these 4 questions do you forget to ask most? Reply 1, 2, 3 or 4 👇"
+}
