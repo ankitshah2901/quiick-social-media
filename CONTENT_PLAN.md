@@ -65,6 +65,12 @@ NOT YET CONFIRMED (do NOT post until moved to CONFIRMED):
   MedsCheck → Ontario delivery / North York location. Include 1–2 matching
   review quotes as point slides when the topic fits.
 - Sun: quick tip or seasonal wellness
+- Compounding is what sets us apart from nearby pharmacies: at least 1 run in every 4 is about compounding,
+  each time from a new angle (what it is, liquid instead of tablet, flavouring for kids, dye- or
+  ingredient-free, different strengths, how to ask your doctor about it, how a compounding pharmacy works).
+  Same rules as "Our services": no specific drugs, no claims, no hormone or GLP-1 compounding.
+- When the owner adds real photos or clips of the store or team to media/, use them (photo / bg_photo)
+  ahead of template icons.
 
 ## What the Instagram algorithm rewards (use it every day)
 - DM shares, watch time/completion, and saves are the strongest signals. End the reel with
@@ -84,14 +90,42 @@ NOT YET CONFIRMED (do NOT post until moved to CONFIRMED):
 ## Captions and links
 - Instagram caption: hook, value, keywords, a save/share prompt, "🔗 Link in bio: quiickmedicine.ca",
   address/phone lines, disclaimer, 3–5 hashtags incl. #QuiickMedicine #NorthYork #PharmacyToronto.
-- Facebook caption: same message but with a clickable tracked link instead of "link in bio":
-  https://quiickmedicine.ca/?utm_source=facebook&utm_medium=social&utm_campaign=<YYYY-MM-DD>-<topic-slug>
+- Facebook caption: same message but with a clickable tracked link (in the first 2 lines) instead of
+  "link in bio". Link to the page that MATCHES the post, not the homepage, plus UTM tags:
+  <page>?utm_source=facebook&utm_medium=social&utm_campaign=<YYYY-MM-DD>-<topic-slug>
+  Matching pages (verified on the site 2026-12-28; homepage https://quiickmedicine.ca/ only if none fits):
+  - Prescription transfer: https://quiickmedicine.ca/transfer-prescription/
+  - Compounding: https://quiickmedicine.ca/compounding/
+  - Flu/COVID vaccines: https://quiickmedicine.ca/vaccine/ (still only mention flu and COVID-19)
+  - Minor ailments: https://quiickmedicine.ca/minorailment/
+  - Ask a pharmacist / general education: https://quiickmedicine.ca/ask-pharmacist/
+  - Location, hours, North York posts: https://quiickmedicine.ca/contactus/
+  - OTC spotlights: cold and flu https://quiickmedicine.ca/product/category/cough-and-congestion/ ;
+    pain https://quiickmedicine.ca/product/category/pain/ ; vitamins
+    https://quiickmedicine.ca/product/category/vitamins-and-minerals/ ; skin
+    https://quiickmedicine.ca/product/category/beauty-personal-care/ ; allergy
+    https://quiickmedicine.ca/product/sub-category/allergy/ ; digestion
+    https://quiickmedicine.ca/product/category/digestion/ ; diabetes
+    https://quiickmedicine.ca/product/sub-category/diabetes-care/ ; first aid
+    https://quiickmedicine.ca/product/category/first-aid-wound-care/ ; sleep
+    https://quiickmedicine.ca/product/category/sleep-relaxation/ ; eyes
+    https://quiickmedicine.ca/product/category/eye-and-ear-care/ ; anything else https://quiickmedicine.ca/shopnow/
+  - Blister packs and MedsCheck have no page yet: use https://quiickmedicine.ca/services/
+  - Never repeat prices or shipping offers shown on the site.
 - Recommended Instagram bio link (owner sets once):
   https://quiickmedicine.ca/?utm_source=instagram&utm_medium=social&utm_campaign=bio
 
-## Daily schedule (America/Toronto)
-- 12:00 PM carousel: separate Facebook POST and Instagram POST (different captions, see above)
-- 7:00 PM reel: separate Facebook REEL and Instagram REEL
+## Posting schedule (owner's choice; overrides anything else in this file)
+- Runs every 3 days. Each run schedules exactly TWO posts at 12:00 PM America/Toronto (Metricool Free = 20/month):
+  - Instagram: REEL (reel.mp4 from brand/generate.py), caption_instagram, firstCommentText = first_comment.
+  - Facebook: carousel POST (carousel_N.png), caption_facebook.
+- Since 2026-12-28 (owner approved): Instagram gets the reel instead of the carousel, because reels reached
+  more people than carousels in November. No Google Business Profile posts unless the owner turns them on.
+
+## Location tag (every post)
+- Tag the pharmacy on both posts with Metricool's "location" field: {"name": "Quiick Medicine"}. If Metricool
+  returns candidates, pick the one at 3250 Dufferin St, North York and reuse its id. If none match, post
+  without a location and say so in the summary.
 
 ## Content length limits (so the template fits)
 - headline ≤ 16 characters, highlight ≤ 14, subhead ≤ 34, intro ≤ 110
@@ -130,3 +164,4 @@ NOT YET CONFIRMED (do NOT post until moved to CONFIRMED):
 - 2026-11-09: Avg reel watch 2.8 s (up from 1.8 s); diabetes reel held 5.0 s. Lead reels with a numbered how-to promise.
 - 2026-12-25: No feed posts Nov 16–Dec 24 (repo and Metricool); IG followers flat at 186 (−1 vs Nov 9). Posting resumed Dec 25, every 3 days.
 - 2026-12-25: Metricool post-level analytics returned no rows even for live November posts; verify the sync before judging formats.
+- 2026-12-28: Competitor/industry review: local pharmacies win with real staff, short video, location tags and matching links. Owner approved: IG reel + FB carousel each run, location tag, matching page links, more compounding.
