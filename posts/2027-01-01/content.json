@@ -1,0 +1,35 @@
+{
+ "topic": "Pills hard to swallow? Compounded liquids and flavours (compounding)",
+ "type": "local",
+ "headline": "Pills hard to",
+ "highlight": "Swallow?",
+ "subhead": "A liquid may be an option.",
+ "intro": "If tablets are a struggle for you or your child, ask us whether compounding could help.",
+ "hero_icon": "pill",
+ "icons": [
+  {"icon": "medicine-syrup", "label": "Liquid forms"},
+  {"icon": "lemon", "label": "Flavour options"},
+  {"icon": "prescription", "label": "Rx required"}
+ ],
+ "panel_title": "Who often asks about it",
+ "tiles": [
+  {"icon": "baby-carriage", "label": "Young kids"},
+  {"icon": "old", "label": "Older adults"},
+  {"icon": "pill-off", "label": "Large tablets"}
+ ],
+ "cta_tag": "Ask our pharmacist!",
+ "hook_tag": "Pharmacist tip",
+ "points": [
+  {"icon": "alert-triangle", "title": "Don't crush it yet", "body": "Some tablets and capsules should not be crushed, split or opened. Ask your pharmacist first.", "tip": "Some are made to release slowly."},
+  {"icon": "medicine-syrup", "title": "Ask about a liquid", "body": "When no commercial liquid fits, a compounding pharmacy may prepare one from your prescription.", "tip": "It always starts with a prescription."},
+  {"icon": "lemon", "title": "Flavour can help", "body": "For kids who refuse bitter medicine, a compounded liquid can often be flavoured to make it easier to take.", "tip": "Ask which flavours are possible."},
+  {"title": "What our patients say", "quote": "I originally found them when I needed a compounding pharmacy for one of my medications, and now I wouldn't go anywhere else for my medication needs.", "source": "Google review"}
+ ],
+ "cta_title_1": "Could compounding",
+ "cta_title_2": "help you?",
+ "cta_body": "Ask your doctor or call us at 416-789-0100.",
+ "reel_hook": "Pills hard to swallow? 3 tips",
+ "caption_instagram": "Hate swallowing pills? You're not alone 💊\n\nLooking for a compounding pharmacy in Toronto? Our North York pharmacy near Yorkdale can help. 3 tips: 1) Don't crush, split or open a pill before asking your pharmacist, because some shouldn't be. 2) When no commercial product fits, a compounding pharmacy may be able to prepare your medication as a liquid. 3) Compounded liquids can often be flavoured, which helps kids who refuse bitter medicine. Compounding always starts with a prescription, so ask your doctor or our pharmacists if it could help.\n\n💾 Save this and send it to a parent whose child refuses medicine.\n\n🔗 Link in bio: quiickmedicine.ca\n📍 3250 Dufferin St #6, North York\n📞 416-789-0100\n\nFor general awareness only. Follow your healthcare professional's advice.\n\n#QuiickMedicine #NorthYork #PharmacyToronto #CompoundingPharmacy #PharmacistTips",
+ "caption_facebook": "Hate swallowing pills? Compounding may offer another option 💊\n👉 https://quiickmedicine.ca/compounding/?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-01-pills-hard-to-swallow-compounding\n\n3 pharmacist tips: 1) Don't crush, split or open a pill before asking your pharmacist, because some shouldn't be. 2) When no commercial product fits, a compounding pharmacy may be able to prepare your medication as a liquid. 3) Compounded liquids can often be flavoured, which helps kids who refuse bitter medicine. Compounding always starts with a prescription, so ask your doctor or our North York pharmacists if it could help. Share this with a parent whose child refuses medicine.\n\n📍 3250 Dufferin St #6, North York | 📞 416-789-0100\n\nFor general awareness only. Follow your healthcare professional's advice.\n\n#QuiickMedicine #NorthYork #PharmacyToronto",
+ "first_comment": "Tablet, liquid or chewable: which do you find easiest to take? Reply with one word 👇"
+}
