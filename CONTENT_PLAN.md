@@ -165,3 +165,6 @@ NOT YET CONFIRMED (do NOT post until moved to CONFIRMED):
 - 2026-12-25: No feed posts Nov 16–Dec 24 (repo and Metricool); IG followers flat at 186 (−1 vs Nov 9). Posting resumed Dec 25, every 3 days.
 - 2026-12-25: Metricool post-level analytics returned no rows even for live November posts; verify the sync before judging formats.
 - 2026-12-28: Competitor/industry review: local pharmacies win with real staff, short video, location tags and matching links. Owner approved: IG reel + FB carousel each run, location tag, matching page links, more compounding.
+- 2027-01-01: Dec 25–31: both runs published; post analytics sync again. FB carousels reach ~10× IG carousels (100–136 vs 9–13).
+- 2027-01-01: IG followers 189 (+3 vs Dec 24). Best: "questions to ask your pharmacist" (FB 136 reach) beat the OTC spotlight (FB 100).
+- 2027-01-01: Still 0 saves, 0 shares, 0 FB link clicks. First IG reel posted Jan 1: compare its reach with the 9–13 carousel baseline.
